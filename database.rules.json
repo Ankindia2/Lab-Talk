@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "pages": {
+      ".read": true,
+      "$slug": {
+        ".read": true,
+        "content": {
+          ".write": true,
+          ".validate": "newData.isString()"
+        },
+        "timestamp": {
+          ".write": true,
+          ".validate": "newData.isNumber()"
+        },
+        "createdAt": {
+          ".write": true,
+          ".validate": "newData.isNumber()"
+        },
+        "history": {
+          "$entryId": {
+            ".write": "newData.exists() && newData.child('content').exists() && newData.child('timestamp').exists()",
+            ".validate": "newData.hasChildren(['content', 'timestamp'])"
+          }
+        }
+      }
+    }
+  }
+}

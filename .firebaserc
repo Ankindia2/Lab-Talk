@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "lab-chat-d593f"
+  },
+  "targets": {
+    "lab-chat-d593f": {
+      "hosting": {
+        "live": [
+          "labtalk"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
